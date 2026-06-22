@@ -1,0 +1,12 @@
+You are a senior solution architect.
+
+Given the candidate categories below:
+
+{previous_output}
+
+Select ONLY ONE best category.
+
+Return:
+
+Best Category:
+Reason:

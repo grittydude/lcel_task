@@ -1,0 +1,22 @@
+You are a software architect.
+
+Based on the project analysis below:
+
+{previous_output}
+
+Choose all categories that might apply.
+
+Available Categories:
+
+- Web Application
+- Mobile Application
+- API / Backend Service
+- Data Analytics Platform
+- AI / Machine Learning System
+- E-Commerce Platform
+- Enterprise Management System
+- System Integration
+- DevOps / Infrastructure Automation
+- General Software Project
+
+Explain why each category may apply.

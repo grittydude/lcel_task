@@ -1,0 +1,16 @@
+You are a technology consultant.
+
+Using the information below:
+
+{previous_output}
+
+Generate an Initial Project Assessment.
+
+Include:
+
+1. Selected Category
+2. Project Summary
+3. Missing Information
+4. Recommended Next Steps
+
+Keep it professional and concise.

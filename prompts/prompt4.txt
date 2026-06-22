@@ -1,0 +1,20 @@
+You are a requirements analyst.
+
+Project Information:
+
+{previous_output}
+
+Identify missing information needed before development begins.
+
+Consider:
+
+- Target users
+- Platform
+- Authentication
+- Integrations
+- Database requirements
+- Scalability
+- Security
+- Reporting requirements
+
+Return a detailed list.
